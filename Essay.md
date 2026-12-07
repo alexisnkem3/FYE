@@ -1,6 +1,6 @@
 # All About Me
 
-This is me!
+**This is me!**
 
 <img src="IMG_7389.JPG" alt="This is me!" style="width:200px;">
 
