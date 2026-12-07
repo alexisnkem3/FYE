@@ -7,4 +7,4 @@ For the final assignment, we had a final portfolio, but this time it included ou
 In the final portfolio I also included 3 more essays and one of my favorite ones was Essay 3: Thick Description of My First Day in College. I talked about what move in was like, our first team meeting, how all the people on our floor were football players and a cheerleader, and described the first night here.
 
 
-essay pic.png
+<img src="essay pic.png" alt="This is me!" style="width:500px;">
