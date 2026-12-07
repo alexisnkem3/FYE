@@ -1,3 +1,3 @@
 # FYS: Survey of Sculpture
 
-In Survey of Sculpture, I learned about different types of sculpture, artistic techniques, and the ways artists use materials to express ideas. We studied sculptures from different time periods and cultures while creating our own projects. This class helped me develop my creativity, artistic skills, and appreciation for three-dimensional art.
+In Survey of Sculpture, I learned about different types of sculpture, art techniques, and the ways artists use materials to express ideas. We looked at sculptures from different time periods and cultures while making our own projects. This class helped me develop my creativity and even though sometimes it was hard coming up with things, it was a fun class.
