@@ -23,4 +23,4 @@ I'm so excited for spring semester to start because I'm ready for a change. Some
 
 [This is my English Class](English.md)
 
-[This is my First Year Experience Class](.md)
+[This is my First Year Seminar Class](FYS.md)
